@@ -6,3 +6,7 @@ id,created_at,class,rider,horse,faults,seconds
 5,"2026-11-07 13:08:32.588886+00",novice,Grey,Harold,11,42.14
 6,"2026-11-07 13:27:09.376467+00",gp,Grey,Harold,28,49.85
 7,"2026-11-07 13:29:16.496568+00",gp,Grey,Harold,16,35.85
+8,"2026-11-28 11:11:59.388842+00",school,Biscuit,Biscuit,0,22.80
+9,"2026-11-28 11:13:15.979062+00",school,Player,Biscuit,0,20.83
+10,"2026-11-28 11:13:44.489646+00",novice,Biscuit,Biscuit,0,29.33
+11,"2026-11-28 11:30:51.183664+00",gp,Player,Biscuit,0,31.00
